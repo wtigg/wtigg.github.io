@@ -21,7 +21,7 @@ p, li { color:#26242F; }
   <div class="wrap">
     <a class="back" href="../index.html">&larr; Urge</a>
     <h1>Tietosuojaseloste</h1>
-    <p class="updated">Viimeksi päivitetty: 10. joulukuuta 2026</p>
+    <p class="updated">Viimeksi päivitetty: 11. joulukuuta 2026</p>
 
     <div class="card">
     <h2>Lyhyesti</h2>
@@ -43,8 +43,12 @@ p, li { color:#26242F; }
     <p>Tilauksista vastaavat Apple ja RevenueCat, joka on tilausinfrastruktuurimme palveluntarjoaja. RevenueCat käsittelee sovelluksen luoman satunnaisen tunnisteen (mukaan lukien alla kuvattu satunnainen asennustunnus) ja ostokuittisi, jotta tilauksesi voidaan avata ja palauttaa. Se ei vastaanota kirjaamiasi kohteita eikä päivittäisiä tarkistuksiasi.</p>
 
     <h2>Käyttötilastot</h2>
-    <p>Urge ei sisällä kolmannen osapuolen analytiikka- tai mainos-SDK:ta. Emme seuraa sinua sovellusten tai verkkosivustojen välillä, emmekä käytä mainostunnistetta. Ensimmäisen käynnistyksen yhteydessä sovellus voi kysyä Applen attribuutiopalvelulta (AdServices), tulisiko asennus Apple Search Ads -kampanjasta. Tämä toimii ilman henkilötietoja: Apple palauttaa vain kampanjatiedot, jotka tallennamme asennuksen yhteyteen.</p>
+    <p>Urge ei käytä kolmannen osapuolen analytiikka-SDK:ta. Ainoa kolmannen osapuolen SDK on Metan, jota käytetään mainostemme mittaamiseen ja joka toimii vain, jos sallit seurannan (katso Mainonnan mittaus alla). Ilman lupaasi emme seuraa sinua sovellusten tai verkkosivustojen välillä emmekä käytä mainostunnistetta. Ensimmäisellä käynnistyskerralla sovellus voi kysyä Applen attribuutiopalvelulta (AdServices), tuliko asennus Apple Search Ads -kampanjasta. Tämä toimii ilman henkilötietoja: Apple palauttaa vain kampanjatietoja, jotka tallennamme asennuksen yhteyteen.</p>
     <p>Jotta näemme, mitkä näkymät auttavat ja missä ihmiset jumittuvat, sovellus lähettää anonyymejä käyttötapahtumia omaan analytiikkatietokantaamme (Supabasen palvelimilla). Esimerkkejä ovat ”perehdytysvaihe nähty”, ”halu kirjattu”, ”halu ohitettu tai ostettu”, ”päivittäinen tarkistus tehty” ja ”tilaus aloitettu”. Mukana ovat hintahaarukka (esimerkiksi ”100-300”), luokka, sovellusversio, iPhone-malli, iOS-versio, kieli, maa-asetus ja aikavyöhyke. Jokaisessa tapahtumassa on sovelluksen asennuksen yhteydessä luotu satunnainen tunniste, joka ei ole yhteydessä nimeesi tai Apple-tunnukseesi. Tapahtumat eivät koskaan sisällä kohteiden nimiä, linkkejä, kuvia, tarkkoja hintoja, nimeäsi, tavoitteitasi tai pohdintojasi. Emme myy näitä tietoja emmekä käytä niitä mainontaan. Jos haluat, että asennuksesi tapahtumat poistetaan, lähetä meille sähköpostia.</p>
+
+    <h2>Mainonnan mittaus (Meta)</h2>
+    <p>Urge ei näytä mainoksia. Selvittääkseen, mitkä Facebook- ja Instagram-mainokset saivat ihmiset löytämään sovelluksen, se sisältää Meta Platformsin ohjelmistokehityspaketin (SDK). Jos napautat iOS:n seurantakehotteessa Salli, se lähettää Metalle: asennukset ja sovelluksen avaamiset, esittelyn (onboarding) päättymisen, ilmaisen kokeilujakson alkamisen ja tilausostot (tilaus, hinta, valuutta, tapahtumanumero) sekä teknisiä tietoja (iPhone-malli, iOS-versio, kieli, IP-osoite) ja Metan mainostunnisteen.</p>
+    <p>SDK ei käynnisty, ellet napauta Salli. Muuten Metalle ei lähetetä mitään, ei edes asennusta. Voit perua lupasi milloin tahansa kohdassa Asetukset &gt; Tietosuoja ja turvallisuus &gt; Seuranta. Mitään kirjaamistasi kohteista, mielihaluista, päivittäisistä kirjautumisista, tavoitteista tai valmentajaviesteistä ei koskaan lähetetä Metalle. Meta käsittelee nämä tiedot itsenäisenä rekisterinpitäjänä oman käytäntönsä mukaisesti: <a href="https://www.facebook.com/privacy/policy">www.facebook.com/privacy/policy</a>. Emme myy mitään tietoja.</p>
 
     <h2 data-coach>Tekoälyvalmentaja</h2>
     <p>Urge sisältää valinnaisen tekoälyvalmentajan. Kun lähetät viestin, sovellus lähettää keskustelun tekstin (enintään viimeiset 10 viestiä) ja osan sovelluksen kontekstista palvelimellemme, joka välittää sen Googlen Gemini-tekoälypalveluun vastauksen laatimista varten. Konteksti voi sisältää tarkastelemasi tuotteen nimen, hinnan, työtunnit ja jäljellä olevan odotusajan, syysi ja säästötavoitteesi, jos olet syöttänyt ne, vastauksesi siitä, mikä laukaisee haluasi, sekä sovelluksesi kielen. Mitään ei lähetetä ennen kuin hyväksyt suostumusnäytön, ja voit peruuttaa suostumuksen milloin tahansa asetuksista.</p>

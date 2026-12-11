@@ -21,7 +21,7 @@ p, li { color:#26242F; }
   <div class="wrap">
     <a class="back" href="../index.html">&larr; Urge</a>
     <h1>Zásady ochrany súkromia</h1>
-    <p class="updated">Naposledy aktualizované: 10. decembra 2026</p>
+    <p class="updated">Naposledy aktualizované: 11. decembra 2026</p>
 
     <div class="card">
     <h2>Stručne</h2>
@@ -43,8 +43,12 @@ p, li { color:#26242F; }
     <p>Predplatné spravujú spoločnosti Apple a RevenueCat, náš poskytovateľ infraštruktúry pre predplatné. RevenueCat spracúva náhodný identifikátor generovaný aplikáciou (vrátane náhodného identifikátora inštalácie opísaného nižšie) a váš potvrdený doklad o nákupe, aby mohol odomknúť a obnoviť vaše predplatné. Nedostáva vaše zaznamenané položky ani vaše prehľady.</p>
 
     <h2>Analytika</h2>
-    <p>Urge neobsahuje žiadne SDK tretích strán na analytiku ani reklamu. Nesledujeme vás naprieč aplikáciami ani webovými stránkami a nepoužívame reklamný identifikátor. Pri prvom spustení sa môže aplikácia opýtať služby atribúcie Apple (AdServices), či inštalácia pochádza z kampane Apple Search Ads. Funguje to bez akýchkoľvek osobných údajov: Apple vráti len informácie o kampani, ktoré uložíme spolu s inštaláciou.</p>
+    <p>Urge nepoužíva žiadne analytické SDK tretích strán. Jediným SDK tretej strany je SDK spoločnosti Meta, ktoré slúži na meranie našich reklám a spustí sa, iba ak povolíte sledovanie (pozri Meranie reklám nižšie). Bez vášho súhlasu vás nesledujeme naprieč aplikáciami ani webmi a nepoužívame reklamný identifikátor. Pri prvom spustení sa aplikácia môže opýtať atribučnej služby Apple (AdServices), či inštalácia pochádza z kampane Apple Search Ads. Funguje to bez akýchkoľvek osobných údajov: Apple vracia iba informácie o kampani, ktoré ukladáme spolu s inštaláciou.</p>
     <p>Aby sme videli, ktoré obrazovky sú užitočné a kde sa ľudia zasekávajú, aplikácia posiela anonymné udalosti o používaní do našej vlastnej analytickej databázy (hostovanej na Supabase). Napríklad "krok úvodu zobrazený", "nutkanie zaznamenané", "nutkanie preskočené alebo kúpené", "kontrola dokončená" alebo "predplatné spustené", s cenovým rozsahom (napríklad "100-300"), kategóriou, verziou aplikácie, modelom iPhonu, verziou iOS, jazykom, nastavenou krajinou a časovým pásmom. Každá udalosť nesie náhodné ID vytvorené pri inštalácii aplikácie, ktoré nie je späté s vaším menom ani Apple ID. Udalosti nikdy neobsahujú názvy položiek, odkazy, fotografie, presné ceny, vaše meno, ciele ani úvahy. Tieto údaje nepredávame ani ich nepoužívame na reklamu. Ak chcete, aby sa udalosti vašej inštalácie vymazali, napíšte nám e-mail.</p>
+
+    <h2>Meranie reklám (Meta)</h2>
+    <p>Urge nezobrazuje žiadne reklamy. Aby zistila, ktoré reklamy na Facebooku a Instagrame priviedli ľudí k objaveniu aplikácie, obsahuje vývojársku súpravu (SDK) spoločnosti Meta Platforms. Ak v dotaze iOS na sledovanie klepnete na Povoliť, odošle spoločnosti Meta: inštalácie a otvorenia aplikácie, dokončenie úvodného nastavenia (onboardingu), začiatok bezplatnej skúšobnej doby a nákupy predplatného (plán, cena, mena, číslo transakcie) spolu s technickými informáciami (model iPhonu, verzia iOS, jazyk, IP adresa) a reklamným identifikátorom Meta.</p>
+    <p>SDK sa nespustí, ak neklepnete na Povoliť. Inak sa spoločnosti Meta neodošle nič, ani inštalácia. Svoj súhlas môžete kedykoľvek odvolať v časti Nastavenia &gt; Súkromie a bezpečnosť &gt; Sledovanie. Nič o vami zaznamenaných položkách, nutkaniach, denných check-inoch, cieľoch ani správach trénerovi sa spoločnosti Meta nikdy neodosiela. Meta tieto údaje spracúva ako samostatný prevádzkovateľ podľa vlastných zásad: <a href="https://www.facebook.com/privacy/policy">www.facebook.com/privacy/policy</a>. Žiadne údaje nepredávame.</p>
 
     <h2 data-coach>AI kouč</h2>
     <p>Urge obsahuje voliteľného AI kouča. Keď odošlete správu, aplikácia odošle text konverzácie (najviac posledných 10 správ) a niektoré kontextové údaje z aplikácie na náš server, ktorý ich preposiela službe AI Gemini od spoločnosti Google, aby vygenerovala odpoveď. Kontext môže zahŕňať názov, cenu, pracovné hodiny a zostávajúci čas čakania na položku, ktorú zvažujete, vaše dôvody a cieľ úspor, ak ste ich zadali, vaše odpovede o tom, čo spúšťa vaše nutkania, a jazyk aplikácie. Pred tým, ako súhlasíte na obrazovke so súhlasom, sa nič neodosiela, a súhlas môžete kedykoľvek odvolať v Nastaveniach.</p>

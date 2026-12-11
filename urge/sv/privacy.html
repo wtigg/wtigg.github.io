@@ -21,7 +21,7 @@ p, li { color:#26242F; }
   <div class="wrap">
     <a class="back" href="../index.html">&larr; Urge</a>
     <h1>Integritetspolicy</h1>
-    <p class="updated">Senast uppdaterad: 10 december 2026</p>
+    <p class="updated">Senast uppdaterad: 11 december 2026</p>
 
     <div class="card">
     <h2>Kort version</h2>
@@ -43,8 +43,12 @@ p, li { color:#26242F; }
     <p>Prenumerationer hanteras av Apple och av RevenueCat, vår leverantör av infrastruktur för prenumerationer. RevenueCat behandlar en slumpmässig identifierare som appen genererar (inklusive det slumpmässiga installations-ID som beskrivs nedan) och ditt kvitto för att låsa upp och återställa din prenumeration. Företaget tar inte emot dina registrerade saker eller dina incheckningar.</p>
 
     <h2>Analys</h2>
-    <p>Urge innehåller inga SDK:er för analys eller annonsering från tredje part. Vi spårar dig inte över appar eller webbplatser och vi använder ingen annonsidentifierare. Vid första start kan appen fråga Apples attribueringstjänst (AdServices) om installationen kommer från en Apple Search Ads-kampanj. Detta fungerar utan personuppgifter: Apple returnerar endast kampanjinformation, som vi sparar tillsammans med installationen.</p>
+    <p>Urge använder ingen analys-SDK från tredje part. Den enda SDK:n från tredje part är Metas, som används för att mäta våra annonser och bara körs om du tillåter spårning (se Annonsmätning nedan). Utan ditt tillstånd spårar vi dig inte mellan appar eller webbplatser och vi använder inget reklam-ID. Vid första start kan appen fråga Apples attribueringstjänst (AdServices) om installationen kom från en Apple Search Ads-kampanj. Detta fungerar utan personuppgifter: Apple returnerar bara kampanjinformation, som vi lagrar tillsammans med installationen.</p>
     <p>För att se vilka skärmar som hjälper och var folk fastnar skickar appen anonyma användarhändelser till vår egen analysdatabas (hostad av Supabase). Till exempel "introduktionssteg visat", "impuls registrerad", "impuls överhoppad eller köpt", "incheckning klar" eller "prenumeration startad", med ett prisintervall (till exempel "100-300"), kategori, appversion, iPhone-modell, iOS-version, språk, landsinställning och tidszon. Varje händelse har ett slumpmässigt ID som skapas vid installationen av appen och som inte är kopplat till ditt namn eller ditt Apple-ID. Händelserna innehåller aldrig namn på saker, länkar, foton, exakta priser, ditt namn, mål eller reflektioner. Vi säljer inte dessa uppgifter och använder dem inte för reklam. Om du vill att händelserna från din installation raderas ber vi dig maila oss.</p>
+
+    <h2>Annonsmätning (Meta)</h2>
+    <p>Urge visar inga annonser. För att veta vilka Facebook- och Instagram-annonser som fick människor att upptäcka appen innehåller den Meta Platforms programutvecklingspaket (SDK). Om du trycker på Tillåt i iOS spårningsfråga skickar den till Meta: installationer och appöppningar, slutförd introduktion (onboarding), start av en gratis provperiod och prenumerationsköp (plan, pris, valuta, transaktionsnummer), tillsammans med teknisk information (iPhone-modell, iOS-version, språk, IP-adress) och Metas reklam-ID.</p>
+    <p>SDK:n startar inte om du inte trycker på Tillåt. Annars skickas ingenting till Meta, inte ens installationen. Du kan när som helst återkalla ditt tillstånd i Inställningar &gt; Integritet och säkerhet &gt; Spårning. Ingenting om dina loggade objekt, impulser, incheckningar, mål eller coachmeddelanden skickas någonsin till Meta. Meta behandlar dessa uppgifter som en självständig personuppgiftsansvarig enligt sin egen policy: <a href="https://www.facebook.com/privacy/policy">www.facebook.com/privacy/policy</a>. Vi säljer inga uppgifter.</p>
 
     <h2 data-coach>AI-coach</h2>
     <p>Urge innehåller en valfri AI-coach. När du skickar ett meddelande skickar appen texten i konversationen (högst de senaste 10 meddelandena) och viss kontextinformation från appen till vår server, som vidarebefordrar den till Googles AI-tjänst Gemini för att skriva svaret. Kontexten kan omfatta namn, pris, arbetstider och återstående väntetid för den artikel du överväger, dina skäl och sparmål om du har angett dem, dina svar om vad som utlöser dina impulser samt appens språk. Inget skickas innan du godkänner en samtyckesskärm, och du kan när som helst återkalla samtycket i Inställningar.</p>
